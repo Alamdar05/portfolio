@@ -263,3 +263,8 @@
  .hero-visual .arch-board,.hero-visual .arch-heading,.hero-visual .arch-step,.hero-visual .arch-footer,.hero-visual .arch-status i{animation:none!important;opacity:1;transform:none}
  .hero-visual .arch-flow::after{display:none}
 }
+/* Keep ENTERPRISE intact in the compact hero sector label. */
+.hero-stats small.stat-sectors{overflow-wrap:normal;word-break:normal}
+.hero-stats small.stat-sectors span{white-space:nowrap}
+@media(max-width:600px){.hero-stats small.stat-sectors{font-size:clamp(7px,2.2vw,9px);letter-spacing:.015em;line-height:1.55}}
+@media(max-width:360px){.hero-stats small.stat-sectors{font-size:7px;letter-spacing:0}}
